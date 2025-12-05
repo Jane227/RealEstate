@@ -1,0 +1,12 @@
+Average square meter price of real estate: 172000.00
+Price of the cheapest property: 5556600
+Average sqm per room of the most expensive apartment in Budapest: 25.00
+Total price of the properties: 260076598
+Condominium properties with total price not exceeding average price:
+Panel [city=Debrecen, price/ sqm=120000.0, sqm=35, numberofRooms=2.0, genre=CONDOMINIUM, floor=0, isInsulated=true, totalPrice=5556600, avgSqmPerRoom=17.5]
+RealEstate [city=Kisvárda, price / sqm=150000.0, sqm=50, numberofRooms=2.0, genre=CONDOMINIUM, totalPrice=7500000, avgSqmPerRoom=25.0]
+RealEstate [city=Nyíregyháza, price / sqm=150000.0, sqm=68, numberofRooms=4.0, genre=CONDOMINIUM, totalPrice=11730000, avgSqmPerRoom=17.0]
+Panel [city=Nyíregyháza, price/ sqm=170000.0, sqm=80, numberofRooms=3.0, genre=CONDOMINIUM, floor=7, isInsulated=false, totalPrice=15639999, avgSqmPerRoom=26.666666666666668]
+Panel [city=Budapest, price/ sqm=180000.0, sqm=70, numberofRooms=3.0, genre=CONDOMINIUM, floor=4, isInsulated=false, totalPrice=16380000, avgSqmPerRoom=23.333333333333332]
+Average square meter price of real estate: 172000.00
+Total price of the properties: 260076598
